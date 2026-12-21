@@ -1,7 +1,7 @@
 {
   "location": "Lancaster, UK",
   "sourceUrl": "https://www.tide-forecast.com/locations/Lancaster/tides/latest",
-  "updatedAt": "2026-12-20T06:13:23.040Z",
+  "updatedAt": "2026-12-21T07:13:05.922Z",
   "metadata": {
     "mergedFromExistingRows": 0,
     "mergedFromFetchedRows": 20,
@@ -10,30 +10,10 @@
       "past": 30,
       "future": 132
     },
-    "coverageStart": "2026-12-20T01:29:00.000Z",
-    "coverageEnd": "2026-12-24T23:26:00.000Z"
+    "coverageStart": "2026-12-21T02:35:00.000Z",
+    "coverageEnd": "2026-12-26T00:14:00.000Z"
   },
   "rows": [
-    {
-      "type": "Low Tide",
-      "time": "1:29 AM (Sun 20 December)",
-      "height": "7.02 ft (2.14 m)"
-    },
-    {
-      "type": "High Tide",
-      "time": "7:28 AM (Sun 20 December)",
-      "height": "23.82 ft (7.26 m)"
-    },
-    {
-      "type": "Low Tide",
-      "time": "2:01 PM (Sun 20 December)",
-      "height": "7.78 ft (2.37 m)"
-    },
-    {
-      "type": "High Tide",
-      "time": "7:52 PM (Sun 20 December)",
-      "height": "24.87 ft (7.58 m)"
-    },
     {
       "type": "Low Tide",
       "time": "2:35 AM (Mon 21 December)",
@@ -113,6 +93,26 @@
       "type": "High Tide",
       "time": "11:26 PM (Thu 24 December)",
       "height": "30.68 ft (9.35 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "6:11 AM (Fri 25 December)",
+      "height": "1.38 ft (0.42 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "11:47 AM (Fri 25 December)",
+      "height": "31.83 ft (9.7 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "6:39 PM (Fri 25 December)",
+      "height": "-0.03 ft (-0.01 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "00:14 AM (Sat 26 December)",
+      "height": "30.84 ft (9.4 m)"
     }
   ]
 }
