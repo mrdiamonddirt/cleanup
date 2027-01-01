@@ -1,37 +1,117 @@
 {
   "location": "Lancaster, UK",
   "sourceUrl": "https://www.tide-forecast.com/locations/Lancaster/tides/latest",
-  "updatedAt": "2026-12-31T01:17:11.747Z",
+  "updatedAt": "2027-01-01T01:17:14.573Z",
   "metadata": {
     "mergedFromExistingRows": 0,
     "mergedFromFetchedRows": 20,
-    "retainedRows": 4,
+    "retainedRows": 20,
     "retentionHours": {
       "past": 30,
       "future": 132
     },
-    "coverageStart": "2026-12-31T04:32:00.000Z",
-    "coverageEnd": "2026-12-31T23:44:00.000Z"
+    "coverageStart": "2027-01-01T05:35:00.000Z",
+    "coverageEnd": "2027-01-06T04:40:00.000Z"
   },
   "rows": [
     {
       "type": "High Tide",
-      "time": "4:32 AM (Thu 31 December)",
-      "height": "24.08 ft (7.34 m)"
+      "time": "5:35 AM (Fri 01 January)",
+      "height": "22.9 ft (6.98 m)"
     },
     {
       "type": "Low Tide",
-      "time": "11:04 AM (Thu 31 December)",
-      "height": "7.15 ft (2.18 m)"
+      "time": "12:08 PM (Fri 01 January)",
+      "height": "8.33 ft (2.54 m)"
     },
     {
       "type": "High Tide",
-      "time": "4:55 PM (Thu 31 December)",
-      "height": "24.87 ft (7.58 m)"
+      "time": "6:02 PM (Fri 01 January)",
+      "height": "23.39 ft (7.13 m)"
     },
     {
       "type": "Low Tide",
-      "time": "11:44 PM (Thu 31 December)",
+      "time": "00:48 AM (Sat 02 January)",
+      "height": "7.78 ft (2.37 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "6:42 AM (Sat 02 January)",
+      "height": "22.44 ft (6.84 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "1:21 PM (Sat 02 January)",
+      "height": "8.83 ft (2.69 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "7:10 PM (Sat 02 January)",
+      "height": "22.71 ft (6.92 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "1:58 AM (Sun 03 January)",
+      "height": "8.3 ft (2.53 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "7:46 AM (Sun 03 January)",
+      "height": "22.67 ft (6.91 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "2:34 PM (Sun 03 January)",
+      "height": "8.56 ft (2.61 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "8:14 PM (Sun 03 January)",
+      "height": "22.84 ft (6.96 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "3:03 AM (Mon 04 January)",
+      "height": "8.1 ft (2.47 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "8:42 AM (Mon 04 January)",
+      "height": "23.43 ft (7.14 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "3:34 PM (Mon 04 January)",
+      "height": "7.71 ft (2.35 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "9:08 PM (Mon 04 January)",
+      "height": "23.52 ft (7.17 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "3:56 AM (Tue 05 January)",
+      "height": "7.42 ft (2.26 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "9:31 AM (Tue 05 January)",
+      "height": "24.48 ft (7.46 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "4:23 PM (Tue 05 January)",
+      "height": "6.63 ft (2.02 m)"
+    },
+    {
+      "type": "High Tide",
+      "time": "9:55 PM (Tue 05 January)",
+      "height": "24.44 ft (7.45 m)"
+    },
+    {
+      "type": "Low Tide",
+      "time": "4:40 AM (Wed 06 January)",
       "height": "6.5 ft (1.98 m)"
     }
   ]
